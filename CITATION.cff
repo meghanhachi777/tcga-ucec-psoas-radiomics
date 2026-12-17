@@ -4,9 +4,10 @@ title: "TCGA-UCEC psoas reference-tissue radiomics: archive audit, reconstructio
 type: software
 license: MIT
 authors:
-  - family-names: "FAMILY-NAME"
-    given-names: "GIVEN-NAMES"
-    affiliation: "AFFILIATION"
+  - family-names: Marino
+    given-names: Carlos
+    affiliation: 1. Pontificia Universidad Católica del Perú Lima, Peru
+                 2. CENTRUM Católica Graduate Business School, Lima, Peru"
 version: "1.0.0"
 date-released: "2026-12-16"
 keywords:
