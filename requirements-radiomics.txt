@@ -1,0 +1,13 @@
+# Step 4 (feature extraction). PyRadiomics 3.0.1 does not build against NumPy 2,
+# so use a separate environment (Python 3.10 or 3.11):
+#   python3.11 -m venv .venv-radiomics && source .venv-radiomics/bin/activate
+#   pip install numpy==1.26.4 setuptools wheel
+#   pip install -r requirements-radiomics.txt --no-build-isolation
+numpy==1.26.4
+pydicom==3.0.2
+SimpleITK==2.5.7
+PyWavelets==1.9.0
+pykwalify==1.8.0
+six==1.17.0
+pandas<2.3
+pyradiomics==3.0.1

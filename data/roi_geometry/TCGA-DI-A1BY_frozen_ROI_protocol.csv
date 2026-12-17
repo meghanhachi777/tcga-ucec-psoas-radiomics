@@ -1,0 +1,3 @@
+patient,protocol_version,roi,z_mm,center_x,center_y,radius_mm,thin_series_uid,thick_series_uid,thin_thickness_mm,thick_thickness_mm,roi_status,expert_validation
+TCGA-DI-A1BY,1,image_left,-428.25,190,295,6.0,1.3.6.1.4.1.14519.5.2.1.1706.4020.131546685884916079440246583205,1.3.6.1.4.1.14519.5.2.1.1706.4020.407960158181194523328861227279,2.5,5.0,provisional_visual_QC,pending
+TCGA-DI-A1BY,1,image_right,-428.25,300,293,6.0,1.3.6.1.4.1.14519.5.2.1.1706.4020.131546685884916079440246583205,1.3.6.1.4.1.14519.5.2.1.1706.4020.407960158181194523328861227279,2.5,5.0,provisional_visual_QC,pending

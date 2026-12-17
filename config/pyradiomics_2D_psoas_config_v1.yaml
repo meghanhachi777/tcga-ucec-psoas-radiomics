@@ -1,0 +1,26 @@
+# Exploratory 2D psoas reference-tissue radiomics
+# PyRadiomics 3.0.1
+# Native DICOM HU values; no image normalization or resampling
+# Original images only; no shape features
+# Expert anatomical ROI validation remains pending
+
+imageType:
+  Original: {}
+
+featureClass:
+  firstorder: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  gldm: []
+  ngtdm: []
+
+setting:
+  binWidth: 25
+  normalize: false
+  resampledPixelSpacing: null
+  minimumROIDimensions: 2
+  force2D: false
+  label: 1
+  distances: [1]
+  additionalInfo: true

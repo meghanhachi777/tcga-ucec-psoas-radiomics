@@ -1,0 +1,7 @@
+patient,roi,z_mm,center_x,center_y,radius_pixels,mask_pixels,reconstruction_thicknesses_mm,geometry_provenance,measurement_verification,verification_tolerance_hu,sd_convention,selection_class,expert_anatomical_validation,source_table
+TCGA-D1-A179,candidate_A,-352.0,210,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv
+TCGA-D1-A179,candidate_A,-347.0,210,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv
+TCGA-D1-A179,candidate_A,-342.0,210,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv
+TCGA-D1-A179,image_right,-352.0,330,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv
+TCGA-D1-A179,image_right,-347.0,330,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv
+TCGA-D1-A179,image_right,-342.0,330,290,7,149,0.625;2.5;5.0,retrospectively_recovered,18_of_18_reproduced,1e-05,sample_ddof_1,exploratory,pending,TCGA-D1-A179_three_level_ROI_analysis.csv

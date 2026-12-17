@@ -1,0 +1,13 @@
+Primary series: 61 in 61 patients; images 11669
+Plane (all images): {'AX': 61}
+Plane (first image only): {'AX': 61}
+Series with embedded localiser images: 0
+Series with mixed slice thickness: 1
+Manufacturer: {'Siemens': 28, 'GE': 25, 'Toshiba': 5, 'Philips': 3}
+Distinct scanner models: 17 (18 distinct model strings)
+Slice thickness (mm): median 5 (range 0.625-5)
+In-plane pixel spacing (mm): median 0.78125 (range 0.351562-0.976562)
+Craniocaudal coverage (mm): median 460 (range 130-659)
+Tube voltage (kVp): {120.0: 47, 140.0: 11, 100.0: 2, 110.0: 1}
+Patient position: {'FFS': 45, 'HFS': 16}
+Contrast-agent entry present: 25 of 61 (17 distinct spellings)

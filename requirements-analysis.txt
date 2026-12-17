@@ -1,0 +1,8 @@
+# Steps 0-3 and 5-7 (curation, header audit, pair screening, summaries, figures)
+# Tested with Python 3.10-3.12.
+numpy>=1.26
+pandas>=2.0
+openpyxl>=3.1
+pydicom==3.0.2
+SimpleITK>=2.5
+matplotlib>=3.8

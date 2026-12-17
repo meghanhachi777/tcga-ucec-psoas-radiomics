@@ -1,0 +1,5 @@
+Pilot: thin-minus-thick pixels below 0 HU, patient median 6.25 pp (range 0.44 to 10.74); positive in 6 of 6
+Pilot without the 3 priority-review ROI pairs: median 6.25 pp
+Nine patients: median 4.44 pp; positive in 9 of 9
+Post hoc screen: 24 of 28 ROIs pass; pilot thick pixels below -30 HU 0.0-0.8 %; failures [5.8, 23.4, 25.5, 28.1] %
+Secondary indicator (> 2 % thick pixels below 0 HU) in pilot ROIs: 5 (2.1-14.0 %)

@@ -1,0 +1,13 @@
+# DICOM images are not redistributed here; download them from TCIA (see README)
+*.dcm
+dicom/
+tcia_download/
+data/dicom_index.csv
+# environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# macOS
+.DS_Store
+._*

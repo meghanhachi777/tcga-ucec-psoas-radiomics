@@ -1,0 +1,7 @@
+criterion,excluded,remaining,patients
+All series in the digest,,912,65
+Modality is CT,148,764,65
+At least 40 images per series,277,487,65
+"Not a reformat, scout or derived series",173,314,65
+Not a chest-only reconstruction,41,273,64
+Pelvic coverage confirmed,6,267,61

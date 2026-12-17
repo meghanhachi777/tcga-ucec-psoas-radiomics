@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite the article and the TCGA-UCEC collection."
+title: "TCGA-UCEC psoas reference-tissue radiomics: archive audit, reconstruction-pair screening and slice-thickness analysis"
+type: software
+license: MIT
+authors:
+  - family-names: "FAMILY-NAME"
+    given-names: "GIVEN-NAMES"
+    affiliation: "AFFILIATION"
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - radiomics
+  - computed tomography
+  - slice thickness
+  - TCGA-UCEC
+  - The Cancer Imaging Archive
+  - reproducibility

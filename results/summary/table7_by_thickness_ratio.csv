@@ -1,0 +1,4 @@
+thickness_ratio,roi_pairs,patients,variance_change_pct,firstorder,glcm,gldm,glrlm,glszm,ngtdm
+2.0,3,2,-49.4,22.6,15.2,35.4,28.2,40.2,34.5
+4.0,11,5,-72.1,45.0,42.9,56.2,48.3,66.2,71.4
+8.0,10,3,-75.2,48.4,44.2,60.6,51.4,74.3,89.0
