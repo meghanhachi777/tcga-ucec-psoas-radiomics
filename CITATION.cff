@@ -10,10 +10,22 @@ authors:
                  2. CENTRUM Católica Graduate Business School, Lima, Peru"
 version: "1.0.0"
 date-released: "2026-12-16"
+repository-code: "https://github.com/meghanhachi777/tcga-ucec-psoas-radiomics"
+
+abstract: >
+  A reproducible DICOM-based workflow for archive curation,
+  identification of metadata-compatible CT reconstruction
+  pairs, instance-level orientation verification,
+  acquisition-time-range matching, and exploratory
+  radiomic analysis of psoas reference tissue in the
+  TCGA-UCEC collection.
+
 keywords:
-  - radiomics
-  - computed tomography
-  - slice thickness
+  - DICOM
+  - Imaging Informatics
+  - Radiomics
   - TCGA-UCEC
-  - The Cancer Imaging Archive
-  - reproducibility
+  - Computed Tomography
+  - Reproducibility
+  - Medical Imaging
+  - PyRadiomics
